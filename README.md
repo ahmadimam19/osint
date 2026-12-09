@@ -1,5 +1,5 @@
 How to install
-
+#
 $ pkg update && pkg upgrade
 $ pkg install python git -y
 $ pip install phonenumbers
